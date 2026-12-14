@@ -1,5 +1,5 @@
 # Amine Msaq
-Full Stack Java Developer** · Software engineering student at 1337 (42 Network)
+**Full Stack Java Developer** · Software engineering student at 1337 (42 Network)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amine-msaq-0495371b9/)
 [![Email](https://img.shields.io/badge/Email-Contact_me-0d1117?style=for-the-badge&logo=gmail)](mailto:amine.msaq@uir.ac.ma)
