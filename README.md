@@ -40,4 +40,4 @@ I build full stack applications with **Java, Spring Boot, React and PostgreSQL**
 
 ## 1337 Profile
 
-[![amsaq's 42 stats](https://badge.mediaplus.ma/black/amsaq)](https://github.com/oakoudad/badge42)
+[![amsaq's 42 stats](https://badge.mediaplus.ma/darkblue/amsaq)](https://github.com/oakoudad/badge42)
