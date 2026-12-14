@@ -1,5 +1,4 @@
 # Amine Msaq
-
 **Full Stack Java Developer** · Software engineering student at 1337 (42 Network)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amine-msaq-0495371b9/)
@@ -37,7 +36,3 @@ I build full stack applications with **Java, Spring Boot, React and PostgreSQL**
 | [**Ordex**](https://github.com/Aminemsaq/ordexFtTranscendence) | Full stack restaurant ordering and operations platform, built in a team of 5 | Spring Boot, React, PostgreSQL, Docker |
 | [**Webserv**](https://github.com/Aminemsaq/webServer) | HTTP/1.0 web server built from scratch in a team of 3, with CGI support | C++98, Sockets, CGI |
 | [**Inception**](https://github.com/Aminemsaq/dockerInception) | Multi-container web infrastructure orchestrated with Docker Compose | Docker Compose, NGINX, MariaDB |
-
-## 1337 Profile
-
-[![amsaq's 42 stats](https://badge.mediaplus.ma/darkblue/amsaq)](https://github.com/oakoudad/badge42)
