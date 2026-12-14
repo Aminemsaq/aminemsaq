@@ -1,31 +1,40 @@
-# **Hi there, I'm Amine Msaq👋**
+<p align="center">
+  <img src="header.svg" alt="Amine Msaq, Full Stack Java Developer" width="100%">
+</p>
 
-## **About Me**
+<p align="center">
+  <a href="https://www.linkedin.com/in/amine-msaq-0495371b9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:amine.msaq@uir.ac.ma"><img src="https://img.shields.io/badge/Email-Contact_me-0d1117?style=for-the-badge" alt="Email"></a>
+</p>
 
-Hello World! 🌍 
+## About me
 
-I'm **Amine Msaq Leet**, a passionate **cybersecurity enthusiast** and **software developer** with a love for solving complex problems and building secure, scalable systems.  
+- Software engineering student at **1337 (42 Network)**
+- Engineering background in **cybersecurity** from the International University of Rabat (UIR)
+- Building full stack applications with **Java, Spring Boot, React and PostgreSQL**
+- Looking for a **final-year internship**
 
-I’m currently pursuing my studies in **Cybersecurity** at the **International University of Rabat (UIR)**, where I’m diving deep into the world of network security, cryptography, and ethical hacking.  
+## Tech stack
 
-In parallel, I’m honing my skills in **software development** and **system design** at **1337 School**, part of the **42 Network**, where I’m exploring the art of building efficient and robust systems.  
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&i=java,spring,react,ts,js,postgres,mysql,docker,nginx,linux&perline=10" alt="Java, Spring, React, TypeScript, JavaScript, PostgreSQL, MySQL, Docker, NGINX, Linux">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&i=c,cpp,py,nodejs,html,css,bootstrap,git,github,postman&perline=10" alt="C, C++, Python, Node.js, HTML, CSS, Bootstrap, Git, GitHub, Postman">
+</p>
 
+## Featured projects
 
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
+| Project | What it is | Stack |
+|---|---|---|
+| [Ordex](https://github.com/Aminemsaq/ordexFtTranscendence) | Restaurant ordering and operations platform (team of 5) | Spring Boot, React, PostgreSQL, Docker |
+| [Webserv](https://github.com/Aminemsaq/webServer) | HTTP/1.0 server built from scratch (team of 3) | C++98, sockets, CGI |
+| [Inception](https://github.com/Aminemsaq/dockerInception) | Containerized web infrastructure | Docker Compose, NGINX, MariaDB |
 
-  
-## **Profil Stats 📈**
+## 42 stats
 
-Check out my **1337 stats** here:  
+<p align="center">
+  <a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/black/amsaq" alt="amsaq's 42 stats"></a>
+</p>
 
-[![amsaq's 42 stats](https://badge.mediaplus.ma/black/amsaq)](https://github.com/oakoudad/badge42)
-
-## **See You Around!** 😎
-
-Thanks for stopping by! Whether it’s coding, cybersecurity, system design, or just chatting about tech, I’m always excited to connect with like-minded people.  
-
-Have a fantastic day, and remember:  
-**"Stay curious, stay secure, and keep building!"**  
-
-Catch you later, buddy! 😁  
-### **Amine Msaq Leet** ✌️
+<p align="center"><i>Stay curious, stay secure, and keep building.</i></p>
